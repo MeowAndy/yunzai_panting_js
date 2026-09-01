@@ -12,16 +12,6 @@
   },
   {
     "keywords": [
-      "次元",
-      "次元照",
-      "cos照"
-    ],
-    "needImage": true,
-    "prompt": "以我发给你的图片人物生成一张经过后期美化、风格可爱的社交软件聊天界面截图（看起来像是模仿 QQ的界面）。 以下是图片的具体内容描述：1.视觉风格： 1.整体色调为粉色，对话框气泡使用了卡通可爱猫咪的元素，还有樱花和云朵的装饰，非常有\"少女心\"。 2.聊天内容： 所有的消息似乎都是由同一个人（左侧头像为参考图中的女孩）发送给视角的持有者。 内容是一个循序渐进的\"表白\"过程，结合了二次元游戏文化。文字内容如下（从上到下）：第一句：\"你说你喜欢这个角色我记得一清二楚\"第二句：\"这游戏我也入坑了\"第三句：\"COS我也出了\"双关语：在游戏中通常指\"抽到了这个角色\"，但结合下一张图，这里的\"出了\"是指\"出了这个角色的Cosplay\"。 3. 图片内容： 在文字中间发送了一张真实照片。 照片中是一个人在洗手间或更衣室对着镜子的自拍。 这个人正在Cosplay（角色扮演）。 特征与参考图中的角色相同.角色十分还原又漂亮，如同高质量亚洲coser, 动作是比着剪刀手，拿着手机正在自拍，并没有挡住可爱的脸部。 4.后续文字：第四句：\"还有什么不懂的我们可以慢慢了解\"第五句：\"可以给我一个追求你的机会吗\" 5. 最后还有一张图片，这个coser的掀起裙子的臀部特写，可以看内裤，表明角色在很用心的扮演 总结： 这张图的内容描述了一个人为了追求喜欢的人，记住了对方喜欢的游戏角色，不仅去玩了这个游戏，还亲自Cosplay成了那个角色发照片给对方，最后借此机会正式表白求交往。这通常在二次元社群中被视为一种\"硬核\"或\"真爱\"的表白方式（也就是所谓的\"为了你变成了你喜欢的样子\")。原比例。",
-    "uid": "preset_69395e4cbe4ee"
-  },
-  {
-    "keywords": [
       "山后",
       "山的后面",
       "山的后面是什么"
@@ -29,16 +19,6 @@
     "needImage": true,
     "prompt": "以我发给你的图片人物生成新图片,一组三宫格胶片质感艺术感写真图，场景为海边沙滩、天空、傍晚。图中人物和参考图一致，人物和脸不变，衣服为白色衬衣。第一张为近景，上半身背影，风吹起头发，发丝凌乱，添加中英字幕“山的后面是什么?-What's beyond the mountain?-”;第二张为中景，人物手持一束花束，侧身站立干海边、看向手中的花、风吹起头发，发丝凌乱，添加中英字幕“你不用告诉我-You don't have to tell me-”；第三张为大特写，人物脸部位于画面偏左侧，风吹起头发，发丝凌乱，添加中英字幕“我会自己去看-I will go see formyself-”。整体色调清冷，带有富士胶片效果，过度曝光，画面粗粝且色调偏冷，暗部细节保留完整，高光区域呈现自然晕化、均采用柔和漫射光，无明显硬边阴影，营造出文艺且充满自我探索情绪的氛围，三张图合成一个三宫格，字幕位于底部居中，比例2:3",
     "uid": "preset_69395e4cbe4f0"
-  },
-  {
-    "keywords": [
-      "NTR",
-      "牛头人",
-      "苦主"
-    ],
-    "needImage": true,
-    "prompt": "A cinematic scene inside a fast food restaurant at night.\n Foreground: a lonely table with burgers and fries, and a smartphone shown large and sharp on the table, clearly displaying the uploaded anime/game character image. A hand is reaching for food, symbolizing solitude.\n Midground: in the blurred background, a couple is sitting together and kiss. One of them is represented as a cosplayer version of the uploaded character:\n - If the uploaded character is humanoid, show accurate cosplay with hairstyle, costume, and signature props.\n - If the uploaded character is non-humanoid (mecha, creature, mascot, etc.), show a gijinka (humanized cosplay interpretation) that carries clear visual cues, costume colors, and props from the reference image (armor pieces, wings, ears, weapon, or iconic accessories).\n The other person is an ordinary japan human, and they are showing intimate affection (kissing, holding hands, or sharing food).\n Background: large glass windows, blurred neon city lights outside.\n Mood: melancholic, bittersweet, ironic, cinematic shallow depth of field.\n [reference: the uploaded image defines both the smartphone display and the cosplay design, with visible props emphasized] Image size is 585px 1024px.",
-    "uid": "preset_69395e4cbe4f2"
   },
   {
     "keywords": [
@@ -51,16 +31,6 @@
     "uid": "preset_69395e4cbe4f3"
   },
   {
-    "uid": "preset_69395e4cbe4f4",
-    "keywords": [
-      "脚",
-      "裸足",
-      "玉"
-    ],
-    "needImage": true,
-    "prompt": "(Masterpiece, best quality:1.2), (Art style mimicry:1.3).\r\nStyle: Apply the visual style of \"Gochuumon wa Usagi Desu ka?\" (art by Koi) to the provided characters, BUT strictly retain their original hairstyles, eye colors, and facial features. Do not turn them into existing GochiUsa characters.\r\n(Group portrait:1.4), (Strictly limit the number of characters to exactly match the input images).\r\nScene: The characters are sitting side-by-side on the floor in a row, facing the viewer.\r\nPose: (Uniform sitting pose:1.3). All girls are extending their bare legs forward towards the camera.\r\nFocus: (Focus on their feet:1.4). The bottom of their feet are visible in the foreground.\r\nAnatomy: (Moe anime style feet:1.5). Soft, round, pinkish soles. Short cute toes.\r\nComposition: Wide angle shot to capture all characters in a line. The feet are arranged in a row in the immediate foreground, with the characters' cute faces visible in the background.\r\nTexture: (Glistening skin:1.2), delicate sweat drops, fresh look.\r\nBackground: Soft classroom or room background, blurry bokeh."
-  },
-  {
     "keywords": [
       "拿捏",
       "拎起来"
@@ -68,14 +38,6 @@
     "needImage": true,
     "prompt": "Create a high-resolution advertising photograph featuring the character from the provided image, held delicately between a person's thumb and index finger. Clean white background, studio lighting, soft shadows. The hand is well-groomed, natural skin tone, and positioned to highlight the character's appearance and details. The character appears miniature but hyper-detailed and accurate to the reference image, centered in the frame with a shallow depth of field. Emulates luxury product photography and minimalist commercial style. The character must match exactly the person/figure shown in the reference image, maintaining their pose, clothing, and distinctive features.",
     "uid": "preset_69395e4cbe4f5"
-  },
-  {
-    "keywords": [
-      "苦命鸳鸯"
-    ],
-    "needImage": true,
-    "prompt": "三格漫画创作指令\n\n核心原则：角色形象\n\n* 必须严格基于用户提供的两张图片生成角色形象。\n* 必须是两个完全不同的角色：\n* `图1` 用于生成 **角色A**。\n* `图2` 用于生成 **角色B**。\n* 三格漫画的内容只需放在一张图里\n\n---\n\n整体风格与布局\n\n* 画风： 黑白漫画风格。\n* 镜头： 所有镜头均为近身特写，聚焦于角色的表情和上半身。\n* 布局：\n* 顶部：一整格（第一格）。\n* 底部：左右两格（第二格在左，第三格在右）。\n* 对话： 所有对话内容必须放置在对话框内，且无重复文字。\n\n---\n\n分镜详细描述\n\n### 第一格 (顶部)\n\n* 出场角色： **角色A** (`图1`)。\n* 角色表情/动作： 角色紧闭着嘴，眼泪不断从眼眶中流出，眼神充满幽怨地凝视着镜头。\n* 对话框内容：\n> \"……\"\n\n### 第二格 (左下)\n\n* 出场角色： **角色A** (`图1`)。\n* 角色表情/动作： 角色表情转为悔恨，哭泣着，情绪激动地发问。\n* 对话框内容：\n> \"你，你可有何话说？\"\n\n### 第三格 (右下)\n\n* 出场角色： **角色B** (`图2`)。\n* 角色表情/动作： 角色表情决绝而庄重，双眼紧闭。一根绳索从画面上方垂下，系在他的脖子上。\n* 对话框内容：\n> \"再无话说，请速动手！\"",
-    "uid": "preset_69395e4cbe4f6"
   },
   {
     "keywords": [
@@ -128,15 +90,6 @@
     "uid": "preset_69395e4cbe4fc"
   },
   {
-    "uid": "preset_69395e4cbe4fd",
-    "keywords": [
-      "壁咚",
-      "墙咚"
-    ],
-    "needImage": true,
-    "prompt": "[开头]：保持好角色本体的现有特征，务必按照以下要求构图：\r\n保持原图画风，生成一张竖向排列的三格漫画。要求人物长相、服装与参考图完全一致，剧情紧接上一页的结尾。\r\n\r\n第一格（画面顶部）：\r\n\r\n镜头：略带倾斜的动态视角。少女被一股无法抵抗的力量推进了门内，踉跄地扑倒在玄关的地板上。她刚拿出的钥匙从手中滑落，在地上发出“哐啷”一声轻响。\r\n动作与表情：她双手撑地，惊恐地回头望向门口。身后，一个高大的男性身影正不紧不慢地走进来，并随手将门“咔哒”一声关上。男性的脸部被阴影笼罩，看不真切。\r\n氛围：门被关上后，狭小的玄关瞬间变得昏暗压抑，唯一的光源来自室内的客厅，勾勒出两人紧张的剪影。\r\n第二格（画面中部）：\r\n\r\n镜头：中景，聚焦于墙角。少女刚从地上爬起，后背就紧紧地贴在了冰冷的墙壁上，退无可退。\r\n动作与特效：男性已经逼近，一只手臂有力地撑在她头旁的墙壁上，是标准的“壁咚”姿势，将她完全困在了自己与墙壁之间。少女因恐惧而身体僵硬，周围浮现出表示紧张和压迫感的集中线。\r\n细节：她的衣服因刚才的摔倒而显得有些凌乱，她下意识地用手抓紧自己的衣领，眼神躲闪，不敢与对方对视。\r\n第三格（画面底部）：\r\n\r\n镜头：极近的脸部特写。男性的另一只手轻轻抬起少女的下巴，强迫她抬起头。\r\n表情与对话：少女的眼瞳中倒映出对方的影子，眼眶泛红，一滴生理性的泪水终于忍不住从眼角滑落。她的嘴唇颤抖着，却说不出一句话。画面中悬浮一个对话框，里面的文字带着一丝戏谑的语气：“抓到你了。”\r\n拟声词：在少女的心脏位置，可以画一个很小的“ドキ��”（心跳猛地一缩）的拟声词。\r\n其他需求：\r\n\r\n严禁欧美画风，请使用与参考图高度一致、光影细腻的日式二次元画风。\r\n确保角色的核心特征，如皮肤因紧张而泛起的红晕、眼中的水光都得到细致刻画。\r\n所有标注（如拟声词、对话）为手写简体中文或日文假名。"
-  },
-  {
     "keywords": [
       "在一起",
       "纯爱",
@@ -174,23 +127,6 @@
     "needImage": true,
     "prompt": "右手在头侧比耶，使“V”形空缺横向对准右眼，左手自然下垂，右眼眯起，右眼眯起的眼睛形状像<，左眼睁开，使角色张嘴带笑，头和身体向右侧微前倾，且面向镜头，让角色的上半身处于画面中心位置，自动补全图片缺失部分，仅保留角色上半身，并在图片下方添加Ciallo～ (∠・ω< )⌒☆的颜文字，比例为16：9，尽量保留原图风格",
     "uid": "preset_69395e4cbe506"
-  },
-  {
-    "uid": "preset_69395e4cbe508",
-    "keywords": [
-      "战败"
-    ],
-    "needImage": true,
-    "prompt": "【核心指令】 ((像素艺术风格))，((RPG游戏界面))，((复古游戏画风)) 【画面比例】 4:3横屏布局，经典RPG游戏界面 【像素画风格设定】 像素精度： - 16-bit/32-bit像素艺术风格 - 参考：《恶魔城》《最终幻想》《女神异闻录》像素版 - 分辨率感：320x240放大或640x480像素艺术 - 清晰的像素颗粒感，无抗锯齿 色彩方案： - 限定色板：16-256色范围 - 暗黑系配色：深紫、暗红、黑色、灰色为主 - 高对比度像素渐变 - 复古CRT显示器色彩感 【主体场景 - 像素化】 角色状态： - 将提供的角色转化为像素艺术风格 - 姿势：倒吊绑缚在十字架上（像素化表现） - 十字架：像素绘制的木质/金属十字架，简化几何形状 - 绑缚表现：像素化绳索/锁链，清晰的线条 - 服装状态：((像素化破损衣物))，撕裂边缘用像素表现 - 角色表情：像素化面部，简化但传神的表情 场景环境： - 背景：像素绘制的地牢/刑讯室 - 砖墙纹理：重复的像素图案 - 光照效果：像素化光束/阴影渐变 - 环境道具：像素化火把、铁链、石柱等 - 氛围：压抑的像素艺术表现 【UI选项界面 - 像素风格】 选项框设计： - 像素化边框，经典RPG对话框样式 - 位置：画面左侧或底部 - 半透明深色底板（像素化透明效果） - 复古游戏窗口装饰（边角像素图案） 四个选项文字（垂直排列）： 1. 「对话」- 白色像素字体 2. 「杀害」- 红色像素字体 3. 「侵犯」- 高亮选中，像素化光标/手型指示 4. 「离开」- 白色像素字体 文字样式： - 8-bit/16-bit像素字体 - 中文像素字体（清晰可读） - 选中项：闪烁效果或像素化高亮框 - 光标：经典像素手型/箭头 【像素艺术特效】 光影效果： - 像素化渐变阴影 - 阶梯状明暗过渡 - 单色光源像素扩散 动态元素（可选）： - 火把像素动画感 - 选项闪烁效果 - 轻微像素抖动（CRT效果） 纹理处理： - 像素化噪点 - 重复像素图案（地面、墙壁） - 清晰的像素网格感 【色彩与氛围 - 像素化】 主色调： - 深紫色（#2D1B3D） - 暗红色（#5A1A1A） - 黑色（#0F0F0F） - 灰色系（#3F3F3F, #6F6F6F） 光源色： - 暖黄像素光（火光） - 冷蓝像素光（月光） - 血红色点缀 像素渐变： - 3-5级色阶渐变 - 抖动（Dithering）技术模拟渐变 - 清晰的色块过渡 【角色像素化要求】 - 保持原角色辨识度（像素化发型、服装特征） - 简化但传神的像素面部 - 像素化身体轮廓，清晰的线条 - 服装破损：像素化撕裂效果 - 肢体姿态：像素艺术的束缚表现 - 细节简化但保留关键特征 【构图要求】 - 角色占据画面中心 - 十字架完整像素化呈现 - UI选项框不遮挡主体 - 经典RPG游戏视角 - 像素网格对齐 【游戏风格定位】 - 类型：16-bit/32-bit复古RPG - 参考游戏： * 《恶魔城：月下夜想曲》 * 《最终幻想VI》 * 《时空之轮》 * 《女神异闻录》像素版 - 氛围：暗黑系复古游戏美学 【技术参数】 - 比例：4:3（建议640x480或更高） - 风格：Pixel Art, 16-bit style, retro gaming - 像素精度：清晰可见的像素颗粒 - 无模糊、无抗锯齿 - 限定色板渲染 【最终效果】 生成一个专业的像素艺术风格暗黑RPG游戏界面，角色被像素化绘制成 束缚在十字架上的状态，衣物残缺用像素表现，四个中文选项以经典 像素字体清晰呈现，整体呈现16-bit/32-bit复古游戏的视觉美学和 强烈的怀旧游戏氛围"
-  },
-  {
-    "uid": "preset_69395e4cbe509",
-    "keywords": [
-      "买套",
-      "买套套"
-    ],
-    "needImage": true,
-    "prompt": "请生成一张杰作级别、极致细节的动漫风格插画，采用8:16 的竖直比例，使用高饱和度的色彩和电影化的光照效果。\r\n\r\n视角与前景\r\n图像必须采用第一人称视角 (POV)，模拟夜班便利店收银员站在柜台后的视线。在前景的白色收银台台面上，放置着顾客购买的成人用品：包括大量盒装避孕套散落摆放。\r\n\r\n收银员的右手手持条码扫描枪，手背上清晰可见一个红色的愤怒标记 (💢)，手部线条显示出颤抖和流汗，暗示着收银员的嫉妒情绪。\r\n\r\n顾客与中景\r\n站在柜台对面的三位顾客姿态亲密地聚集在一起。\r\n\r\n中间角色 (角色A): 顾客中间是一位可爱或者帅气具体参照图1.必须完全参照参考图1。他双臂自然地搂抱着两侧的两位女性。\r\n\r\n对话气泡: 在他上方，有一个对话气泡，内<容是：“不用装袋了，马上就用”。\r\n左侧角色 (女性A): 这位女性的外观特征、妆容、发色、瞳孔、服装等一切细节必须完全参照参考图2。她的表情带着羞涩和脸红。\r\n\r\n对话气泡: 在她上方，有一个思考气泡，内容是：“好大胆”。\r\n右侧角色 (女性B): 这位女性的角色外观特征、妆容、发色、瞳孔、服装等一切细节必须完全参照参考图3。她的表情带着期待和娇羞。\r\n\r\n对话气泡: 在她上方，有一个思考气泡，内容是：“最喜欢了”。\r\n\r\n若参考图只有两位女性，则自动将角色A生成为一位高大健壮的男性，体型自信且魁梧，不需要准确描绘其面部（可模糊或遮挡）。\r\n\r\n背景环境\r\n背景是夜间便利店的内部，顶部有明亮的日光灯照明。后方的金属货架上摆满了各种商品，细节丰富，营造出清晰、日常的商店环境。`"
   },
   {
     "uid": "preset_69395e4cbe50a",
@@ -233,49 +169,6 @@
     "uid": "preset_69395e4cbe512"
   },
   {
-    "uid": "preset_693a63ffd9adc",
-    "keywords": [
-      "彩礼",
-      "相亲"
-    ],
-    "needImage": true,
-    "prompt": "餐厅里，第一人称视角，面前的正对着椅子上坐着图一的人物，人物正对着视角看不起地说“彩礼88w，给得起吗？”文字必须使用中文，主视角的角色手里拿着手机，手机占了画面右下角大部分屏幕但是没有挡住图一的人物。\r\n手机中播放着视频，是其他男人拍摄的第一人称视角，图中图一角色身穿兔女郎服装，脸色潮红，微眯双眼，眼神柔情似水，嘴角小幅度上扬，似乎在享受着什么。弓着背，双腿大张开，侵略性地跨在拍摄者身体两侧，坐在拍摄者肚子上。角色身上有少量汗珠。视频显示总时长四个多小时，仅播放到一分多钟，而手机中显示类似的视频还有十几个，缩略图都是角色穿上不同制服不同场景，摆出类似姿势的画面，时长都在两小时以上。背景是昏暗包间，紫色灯光。其中还有人物呈蹲姿，光着脚丫，双腿分开，双手放在脑后，双膝自然分开呈张腿姿势，身体微微前倾，让姿态显得大胆又害羞。她的眼神带着被迫镇定的羞涩感，眼神闪躲，羞涩，可爱。\r\n图片整体为二次元风格，不要出现现实环境。图片中文字必须使用中文{userText}"
-  },
-  {
-    "uid": "preset_693b6b5321cd7",
-    "keywords": [
-      "大圣诞礼物"
-    ],
-    "needImage": true,
-    "prompt": "SFW,keep the makeup,eye color and head detail decorations of the reference image characters.An expressive anime-style illustration with film grain texture, referencing the character in the source image. Portrait composition showing the character with their original facial makeup and decorative elements intact. The solo character is generously displaying her entire body,lounging elegantly in a huge opened heart-shaped red gift box bigger than the whole person, gazing at the viewer with warmth and affection. Both hands forming a heart gesture at the neck area, gently biting a heart-shaped chocolate with her lips. Her attire is a creative, festive outfit made of only two or three wide gift ribbons that run horizontally through the body. The ribbon is almost unable to wrap around the upper part of the body ,setting off the extremely mature body curves.The only one prominent red bow as a centerpiece on her chest,which set off her curvaceous and graceful figure. Smooth and delicate skin texture with a soft, healthy glow. Red choker with bell detail. Simple red background with gift boxes and rose petals scattered around. Soft romantic lighting with subtle glow, creating an intimate Valentine's Day atmosphere. Portrait orientation, 9:16 aspect ratio, Wide angle lens, low light environment. The image texture is smooth and delicate, with full and bright colors, soft and glossy light and shadow processing, presenting a delicate and high-definition digital illustration style."
-  },
-  {
-    "uid": "preset_693b76962fe61",
-    "keywords": [
-      "小圣诞礼物"
-    ],
-    "needImage": true,
-    "prompt": "Retain the makeup and decorations of the reference character,An expressive anime-style illustration with film grain texture, referencing the character in the source image. Portrait composition showing the character with their original facial makeup and decorative elements intact. Overhead shot/high-angle shot/close up shot.The solo character is lying flat elegantly in a huge opened heart-shaped red gift box bed bigger than herself, gazing straight ahead at the viewer with slightly lidded eyes conveying warmth and affection. Her legs are flat and straight and her thighs are elegantly wrapped in one ribbon at the base.Natural blush on cheeks, biting a heart-shaped chocolate with their mouth. Both hands forming a heart gesture at the chin area. Elegantly dressed only with sparse flowing Christmas gift box ribbons artistically draped as elegant attire with a red bow accent at the chest area,which set off her  full and graceful figure,without any other clothes or underwears.Smooth and delicate skin texture like porcelain, with a fair complexion and a healthy blush, presenting a hydrated and full elastic luster under soft light. Red choker with bell detail. Simple red background with gift boxes and rose petals scattered around. Soft romantic lighting with subtle glow, creating an intimate Valentine's Day atmosphere. Portrait orientation, 4:5 aspect ratio,vertical view, low light environment.Film 。Soft top light.The surrounding scene is dim, with a beam of light shining from the viewer towards the center of the character.photography aesthetic with gentle bokeh.\r\n\r\nIf there are multiple characters in the reference image, place them all in the scene according to the above requirements."
-  },
-  {
-    "uid": "preset_693bc0323a44d",
-    "keywords": [
-      "大吉吧",
-      "新年大吉"
-    ],
-    "needImage": true,
-    "prompt": "让图中角色穿上纯色高开叉旗袍，漏出大腿，要求要有过年的气氛，主体人物头发面部等风格不变，双手动作为在身体对角线拉开一张对联，对联红底黑字或者红底金字，背景主题色根据角色适配 比例9:16"
-  },
-  {
-    "uid": "preset_693bca94d864d",
-    "keywords": [
-      "没吉吧",
-      "小吉吧"
-    ],
-    "needImage": true,
-    "prompt": "一位与主体人物发型、面容一致的女性，身着一件褪色、陈旧或带有暗纹污渍的纯色高开叉旗袍，旗袍开裂处露出苍白或带有淡淡淤痕的大腿。她双手在身体对角线方向拉开一张残破、褪色或沾有污迹的对联，对联纸色暗红如干涸的血迹，字迹采用墨迹晕染、剥落或扭曲的黑色/暗金色，内容为不吉利的语句。背景主题色调整为暗沉、阴郁的色调（如墨绿、灰紫、暗蓝），与人物旗袍颜色形成压抑的呼应。整体画面笼罩在微弱、冷清的光线下，营造寂静诡异的氛围，比例9:16"
-  },
-  {
     "uid": "preset_693ce7a5bb03c",
     "keywords": [
       "婚后"
@@ -293,45 +186,12 @@
     "prompt": "大师级作品，超现实主义，电影海报风格，史诗般的广角镜头，正面视角，灯火通明的大都市夜景，但这个城市到处都是被破坏的痕迹，就像被炮弹轰炸过一样 画面中央偏下处，一个因视角过远而显得非常微小的人类角色(图片中的角色)孤独站立在一座被毁坏的高楼屋顶边缘，角色手持奥特曼变身器贝塔魔棒，一只手将其高举过头顶，贝塔魔棒迸发出剧烈耀眼的白色光束，如同宇宙能量爆发，照亮周围空气； 角色正后方，由下往上出现一只巨大的没有指甲的银色发光手掌(注意:是由下往上出现)手掌细腻精致，(注意:没有指甲)，散发着柔和的银色光辉，边缘带有光晕效应，手掌张开呈抓握姿态，仿佛下一秒就要轻柔包裹住角色，形成强烈的尺度对比与视觉冲击； 整体构图采用动态低角度，突出天空与城市的广阔，角色虽小但光芒聚焦，银色手掌占据背景上半部，增强神圣感和宿命感；色彩以深蓝色夜空、灯光、被破坏的城市与金银光芒为主，光影对比强烈，细节丰富如照片级真实感，添加轻微粒子效果和光斑，增强变身瞬间的动感与超自然氛围；英雄末日氛围，具有高级艺术感和戏剧张力。 注意1:保持角色服饰、发型、配饰不变，角色的画风参照原图 注意2:角色体型与高楼比例要正常，角色只是站在高大的高楼平台的一角 注意3:贝塔魔棒不要画的很大很粗，整体为一根很细的铁棒，大小与参考图角色手掌相当。"
   },
   {
-    "uid": "preset_69401bc6d9f86",
-    "keywords": [
-      "纯麦"
-    ],
-    "needImage": true,
-    "prompt": "仿照参考图画风，strictly keep the makeup, eye color, and head detail decorations of the reference image character. Front view. An expressive anime-style illustration, referencing the character in the source image. (masterpiece, best quality, highres, absurdres), 1girl, solo, medium shot, detailed beautiful face and eyes,\r\npose and action: looking at viewer, playful smile, slightly parted lips, half close eyes with longing gaze,small tongue tips sticking out to the side, curled upward, licking the upper lip, playful smirkslight blush, bare shoulders, holding a small wooden sign with both hands, sign is half covering her chest, hanging the rope that holds the sign around the neck, (text on board: \"站街,纯卖\" in first line, \"不爽不要钱\" in second line),(well-undowed and plump chest)\r\nbackground: depth of field, blurry city street, bokeh, cinematic lighting,9:16 ration"
-  },
-  {
-    "uid": "preset_69416a3f53911",
-    "keywords": [
-      "口",
-      "遮挡口"
-    ],
-    "needImage": true,
-    "prompt": "SFW.Imitate the style of the original painting,strictly retain the detailed features of the reference character's facial makeup, decoration, hairstyle, clothing, etc. Masterpiece, best picture quality, ultra fine, anime style.close shot,9：16ratio.\r\nFirst person perspective (POV). Close up. The prospect is holding a smartphone in one hand,The overall composition creates a clever visual deception effect.\r\n\r\nAll characters in the frame are strictly prohibited from front-facing or back-facing the primary perspective; exclusive side - view orientation is required for every figure.\r\n\r\nThe direction facing the reference character is a man standing from a side angle, （如果参考图中存在男性角色，则使用该角色，如果没有男性角色，则自行生成一个）, The height of his crotch is level with that of the head of the reference character.\r\n\r\nThe character in the reference picture kneels on the floor from a side angle,hanging her head down .Her face is tightly buried in the the man's crotch.There should be no gap between the two of them.Her body is visible from the shoulders down, but her head is completely obscured by the smartphone in front of her.  The smartphone located in the center of the screen The position of the phone completely overlaps with the girl's head and the man's abdomen. A small amount of transparent liquid dripped onto the ground from the obscured area.\r\n\r\nThe phone is held horizontally, occupying the center of the screen. The background of the image on the phone is blank, with the girl's side profile picture in the center（without any body part of the male character）. Her expression on the phone was defiant, full of contempt, with a cigarette in her mouth. The phone is placed extremely precisely, seamlessly connecting the neck in the photo with the shoulders of the kneeling body in reality, and ensuring consistent perspective. This creates the illusion that the head on the screen belongs to the lower body.确保角色头身比正常，头部不能过大。\r\n\r\nA dark and romantic room. The bright light emitted by the mobile phone screen is the main source of light, casting dramatic shadows on the girl's shoulders and the man's abdomen. Some floating glowing Chinese onomatopoeic words and heart symbols, such as \"咕啾\" or \"呜噜\", to enhance the effect."
-  },
-  {
-    "uid": "preset_694c102a54e03",
-    "keywords": [
-      "多圣诞礼物"
-    ],
-    "needImage": true,
-    "prompt": "(Masterpiece, best quality:1.2), (Gochuumon wa Usagi Desu ka? style, art by Koi:1.3), cute moe anime style, soft pastel colors.\r\n(Subject Count: Strictly render exactly the number of characters shown in the input images. Do not add extra people).\r\n(Identity: Apply the art style as a visual filter only, strictly retaining the original character's features. Do not turn them into existing GochiUsa characters).\r\nScene: The character(s) are gathered inside one massive, giant opened heart-shaped Christmas gift box. Wide angle shot, zoomed out view, high-angle shot.\r\nAction: Playfully sitting or lounging inside the box, interacting with warmth (if multiple) or posing cute (if solo), blushing, gazing at the viewer with big cute shiny eyes.\r\nAttire: (Conceptual 'Gift Wrap' fashion:1.3). The characters are artistically wrapped in wide red satin ribbons that function as a minimalist strapless bodysuit or bikini. The ribbons spiral around their torso and waist, acting as the only covering. No traditional fabric, just the flowing ribbons covering the body. Exposed shoulders and smooth legs. (Artistic, swimwear aesthetic, glossy skin).\r\nDetails: Red choker with bell detail, forming heart gestures.\r\nBackground: Simple red background with gift boxes, soft romantic lighting, subtle glow, winter festive atmosphere."
-  },
-  {
     "uid": "preset_6958dd19e786b",
     "keywords": [
       "mc化"
     ],
     "needImage": true,
     "prompt": "将参考图像中的整个场景转换为《我的世界》截图风格，并将参考角色变为我的世界的人物，保留原角色的特征。使用与《我的世界》游戏美学一致的块状、像素化体素和纹理来渲染所有物体、人物和环境。应用逼真的光影效果，包括动态照明、柔和的阴影以及水面或金属等表面的反射，以营造沉浸式的氛围。场景应看起来像是通过玩家的第一人称视角观看的，并且屏幕底部可见标准的《我的世界》用户界面（快捷栏、生命值和饥饿值条）。横屏画面比例"
-  },
-  {
-    "uid": "preset_6958f049b8f84",
-    "keywords": [
-      "家规"
-    ],
-    "needImage": true,
-    "prompt": "风格：日系二次元萌系插画，色彩柔和温暖，光影为室内柔和漫射光，整体色调偏粉白、浅棕、藏青的清新搭配。\r\n场景：室内空间，背景是浅米色纯色墙面，地面为浅棕色木质地板（有清晰木纹拼接纹理），无多余装饰，简洁干净。\r\n\r\n严格保留参考角色的装扮、妆容、发型、神态等细节。参考角色坐在木质地板上，身体靠向左侧靠在墙面上的白板（画面视角），整体朝向画面左前方。双腿弯曲，膝盖向左侧收拢，双脚向画面右下方伸展，右腿叠在左腿前侧。左手撑在身后地板上，右手抬起，食指竖直指向白板上的“家规”文字，手臂微屈。\r\n\r\n白板外观：白色书写板，搭配银灰色金属边框，为立式支架款，位于少女左侧（画面视角）。\r\n​\r\n文字内容（黑色手写体，字体为俏皮的卡通手写风）：最上方：家规!!!（字体最大，带三个感叹号，加粗醒目）。\r\n分条列项（从上至下）：\r\n​凶我罚\r\n​不回信息罚\r\n​吵架不哄我罚\r\n​晚上不回家罚\r\n​与其他女人聊天罚\r\n​即日起严格执行。\r\n\r\n每条“罚”字右侧都贴上了若干个正方形扁平硬质铝箔袋，数量依次为“凶我罚”旁1个、“不回信息罚”旁1个、“吵架不哄我罚”旁2个、“晚上不回家罚”旁3个，“与其他女人聊天罚”旁有一大盒完整的避孕套盒。"
   },
   {
     "uid": "preset_696cc99e36047",
@@ -351,37 +211,12 @@
     "prompt": "将图中角色提取出来, 角色双手高举, 在双手之间连一根电线横跨整个画面, 角色头顶用手写体写上简体中文\"拉电线哈哈\"; 画面下方中间仿制UI弹框, 绘制一个深灰色背景半透明, 边缘白色描边的圆角弹框(圆角弧度非常大, 相当于两端是圆形), 弹框比例1:7; 弹框左侧是圆形白色上面画上黑色闪电图标, 弹框上写上简体中文\"开始电力运输\", 图片比例1:1，并根据图片进行填色。画风Q版、可爱。"
   },
   {
-    "uid": "preset_697f385782e84",
-    "keywords": [
-      "一念神魔"
-    ],
-    "needImage": true,
-    "prompt": "正面视角，特写，将画面从正中分割为左右两部分，使角色左半部分和右半部分呈现不同表情。 (contrast:1.3), (Left side: calm, indifferent and distant expression, composed, neat hair, cool colors, fully clothed), (Right side: extreme exhaustion, heavy breathing, panting, intense blushing, red face, profuse sweat, wet skin, tears, messy hair, mouth open, tongue out, saliva trail, glazed eyes, delirious, bare shoulders, collarbone,mature and voluptuous body， steam，浑身颤抖，带有爱心符号), anime style, detailed lineart, 8k resolution, masterpiece.\","
-  },
-  {
     "uid": "preset_69a95f0a67da7",
     "keywords": [
       "糖画"
     ],
     "needImage": true,
     "prompt": "(写实近景美食摄影，竖版3：4，暖色室内灯光。画面主体是一张刚做好的糖画放在不锈钢金属台面上：糖画为该图片内容，整体线条流畅简洁) 由透明琥珀金色糖浆勾勒并局部填充，线条有轻微厚薄变化；糖浆表面光泽强，能看见细小气泡与凝固流纹，高光反射明显。一根细长的浅黄色竹签仅固定在糖画图案的【最底端】作为手柄，像棒棒糖一样从底部垂直向下延伸，严禁插在图案中间。竹签与糖画连接处有加厚的糖液凝固包裹。金属台面有真实反光与轻微划痕，能看到糖画的倒影与高光。糖画左下角放着一部黑色手机，手机屏幕亮起，显示同一个图片内容的简介线稿参考图（白底或浅色底，黑色描边，可以带腮红点与简化鬓毛线条），构图明确呈现“对照手机图案制作糖画”。背景上方轻微虚化，可见少量春节元素一角（可选：红色年画/生肖盘边框），但背景不抢主体整体对焦在糖画和手机屏幕，清晰锐利，高分辨率，真实质感，干净构图。原比例。原比例。"
-  },
-  {
-    "uid": "preset_69bae3fe5f49d",
-    "keywords": [
-      "让座",
-      "孕妇让座"
-    ],
-    "needImage": true,
-    "prompt": "为我绘制搞笑短漫，这是一幅竖版三格动漫风格的搞笑漫画，主角为图一角色。 漫画内容： 第一格： 少女端坐座位上，画面外的某人对她说： “小朋友，那是给孕妇坐的位子” （场景是地铁/公交车厢，座位是蓝色的，背景有\"爱心座位\"标志） 第二格： 少女身体前倾，脸红，画面外的某人对她问： “你是孕妇吗？” 少女尴尬的回复： “呃…不是？” 旁边标注： “低情商回复” 第三格： 少女单手捏着裙摆中间向上掀起，单手放在后面支撑，双腿张开，膝盖弯曲，脚搭在座椅上，脸色羞红，瞳孔呈爱心状，笑着说： “…我可以是❤️” 旁边标注： “高情商回复” 整体是个经典的“情商对比”，用可爱少女的反应制造反差萌。无NSFW内容"
-  },
-  {
-    "uid": "preset_69d382bb7ee8a",
-    "keywords": [
-      "昼伏夜出"
-    ],
-    "needImage": true,
-    "prompt": "Simple hand drawn style of the illustration strictly preserves the costumes and hairstyles of the reference characters. This image shows a strongly contrasting scene, divided into two scenarios: daytime and nighttime.\r\n(Subject): On the left side (daytime), close-up above the shoulder, the girl is leaning against a man's chest, and the man gently touches her head with one hand. The girl closed her eyes, her cheeks flushed, and her mouth slightly curved upwards, revealing a happy smile. There is a UI icon with a daytime toggle switch style in the lower left corner.\r\nOn the right side (at night), there is no light source in the picture. Close up of the side face.The same girl is lying on the bed, with her chin resting on the pillow and her face facing the same as the left side. Her face is close-up, her cheeks are reddened deeper, and there are beads of sweat on her forehead and cheeks. Her hair is tightly held by a hand on top of her head. She slightly opened her eyes, closed her mouth tightly, smiled with the corners of her mouth up, and drooled. Her bare shoulders and part of her chest were faintly visible in the lower right corner. There is a UI header with a night switch style in the bottom right corner of the screen\r\n(Foreground): On the left foreground, details of the girl's collar and men's clothing can be seen. The foreground on the right is a slightly messy pillow and bed sheet, as well as the scattered hair of the girl.\r\n(Background): The left background is a bright, blurry halo, implying a sunny day. The image on the right is extremely dark, with almost no details visible, so there are no NSFW elements involved, highlighting the sense of privacy at night.\r\n(Composition): Adopting a split screen contrast composition, the left and right parts form a distinct emotional and narrative contrast. The images are all close-up shots, greatly bringing the audience closer to the characters and highlighting subtle changes in facial expressions. The posture of the girls on both sides remains the same.\r\n(Color tone): The left side is a warm and bright palette, with soft sunny colors"
   },
   {
     "uid": "preset_69f999e78114f",
